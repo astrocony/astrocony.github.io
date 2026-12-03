@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,90 +13,207 @@
 
 <body>
 
-    <!-- MAIN INTRO -->
-    <header class="hero">
+    <!-- MAIN TITLE -->
 
-        <!-- INTRO VIDEO -->
-        <video class="hero-video" autoplay muted loop playsinline>
-            <source src="video.mp4" type="video/mp4">
-        </video>
+    <header class="hero-text">
 
-        <!-- TITLE AND PORTFOLIOS -->
-        <div class="hero-content">
-
-            <div class="hero-text">
-                <h1>Astrocony</h1>
-                <p>Art &amp; Creativity</p>
-            </div>
-
-            <nav class="portfolios">
-
-                <a href="paintings/" class="portfolio">
-                    <div class="circle">
-                        <img src="img/cisnes17cerca.JPG" alt="Painting">
-                        <div class="hover-info"><span>Explore ↗</span></div>
-                    </div>
-                    <h2>Painting</h2>
-                </a>
-
-                <a href="photography/" class="portfolio">
-                    <div class="circle">
-                        <img src="images/photo.JPG" alt="Photography">
-                        <div class="hover-info"><span>Explore ↗</span></div>
-                    </div>
-                    <h2>Photography</h2>
-                </a>
-
-                <a href="illustrations/" class="portfolio">
-                    <div class="circle">
-                        <img src="images/illustration.jpg" alt="Illustration">
-                        <div class="hover-info"><span>Explore ↗</span></div>
-                    </div>
-                    <h2>Illustration</h2>
-                </a>
-
-                <a href="/store">
-                    <div class="circle">
-                        <img src="images/webtoon.jpg" alt="Webtoon">
-                        <div class="hover-info"><span>Read ↗</span></div>
-                    </div>
-                    <h2>Webtoon</h2>
-                </a>
-
-                <a href="/introgame" class="portfolio">
-                    <div class="circle">
-                        <img src="images/lua-game.JPG" alt="Lua Game">
-                        <div class="hover-info"><span>Play ↗</span></div>
-                    </div>
-                    <h2>Lua Game</h2>
-                </a>
-
-            </nav>
-        </div>
+        <h1>Astrocony</h1>
+        <p>Art &amp; Creativity</p>
 
     </header>
 
+
+    <main class="main-layout">
+
+        <!-- INTRO VIDEO -->
+
+        <div class="video-container">
+
+            <video class="hero-video"
+                   autoplay muted loop playsinline>
+
+                <source src="video.mp4" type="video/mp4">
+
+            </video>
+
+        </div>
+
+
+        <!-- ABOUT ME -->
+
+        <section class="about-me">
+
+            <div class="about-content">
+
+                <img
+                    src="IMG_3589.jpg"
+                    alt="Maria Constanza Lepe"
+                    class="about-photo"
+                >
+
+                <p class="about-subtitle">
+                    The person behind Astrocony
+                </p>
+
+                <h2>A little about me</h2>
+
+                <div class="about-divider"></div>
+
+                <p>
+                    Hi! My name is Maria Constanza Lepe,
+                    and I'm originally from Viña del Mar, Chile.
+                    I'm currently pursuing a Master's degree in
+                    Astrophysics at the University of Wrocław, Poland.
+                </p>
+
+                <p>
+                    Beyond my passion for physics and astronomy,
+                    I love creating art. Here, you can explore my
+                    artistic work, discover my different interests,
+                    and follow the new creative projects I'm
+                    currently developing.
+                </p>
+
+                <p>
+                    One thing that defines me is that I don't like
+                    limiting myself to a single discipline.
+                    I see art and creativity in everything, and
+                    what makes me happiest is creating, exploring,
+                    and bringing that creativity wherever life
+                    takes me.
+                </p>
+
+                <p class="about-welcome">
+                    Welcome to my little universe, Astrocony. ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PORTFOLIOS -->
+
+        <section class="portfolio-section">
+
+            <h2 class="section-title">
+                Explore my creative world
+            </h2>
+
+            <p class="section-subtitle">
+                Different passions, one universe.
+            </p>
+
+            <nav class="portfolios">
+
+                <!-- PAINTINGS -->
+
+                <a href="paintings/" class="portfolio">
+
+                    <div class="circle">
+
+                        <img
+                            src="img/cisnes17cerca.JPG"
+                            alt="Paintings"
+                        >
+
+                        <div class="hover-info">
+                            <span>Explore ↗</span>
+                        </div>
+
+                    </div>
+
+                    <h2>Paintings</h2>
+
+                </a>
+
+
+                <!-- PHOTOGRAPHY -->
+
+                <a href="photography/" class="portfolio">
+
+                    <div class="circle">
+
+                        <img
+                            src="images/photo.JPG"
+                            alt="Photography"
+                        >
+
+                        <div class="hover-info">
+                            <span>Explore ↗</span>
+                        </div>
+
+                    </div>
+
+                    <h2>Photography</h2>
+
+                </a>
+
+
+                <!-- ILLUSTRATIONS -->
+
+                <a href="illustrations/" class="portfolio">
+
+                    <div class="circle">
+
+                        <img
+                            src="images/illustration.jpg"
+                            alt="Illustrations"
+                        >
+
+                        <div class="hover-info">
+                            <span>Coming soon</span>
+                        </div>
+
+                    </div>
+
+                    <h2>Illustrations</h2>
+
+                    <p class="coming-soon">
+                        Coming soon
+                    </p>
+
+                </a>
+
+            </nav>
+
+        </section>
+
+    </main>
+
+
     <!-- FOOTER -->
+
     <footer>
-        <p class="footer-title">Let's connect!</p>
+
+        <p class="footer-title">
+            Let's connect!
+        </p>
 
         <div class="social-links">
+
             <a href="https://www.instagram.com/astrocony/"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank"
+               rel="noopener noreferrer">
                 Instagram ↗
             </a>
 
             <a href="https://www.tiktok.com/@astrocony"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank"
+               rel="noopener noreferrer">
                 TikTok ↗
             </a>
 
             <a href="mailto:astrocony@gmail.com">
                 Contact ↗
             </a>
+
         </div>
 
-        <p class="copyright">© 2026 Astrocony</p>
+        <p class="copyright">
+            © 2026 Astrocony
+        </p>
+
     </footer>
 
 </body>
